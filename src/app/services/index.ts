@@ -215,5 +215,15 @@ export const endPoints = {
     byId: (profileId: number) => `${API}/seller-profiles/${profileId}`,
     getBySeller: (sellerId: number) => `${API}/seller-profiles/by-seller/${sellerId}`,
     getByBranch: (branchId: number) => `${API}/seller-profiles/by-branch/${branchId}`
+  },
+  categories: {
+    getAll: `${API}/categories`
+  },
+  products: {
+    createBatch: `${API}/products/batch`,
+    lookup: (branchId: number) => `${API}/products/branch/${branchId}/lookup`
+  },
+  sales: {
+    createBatch: `${API}/sales/batch`
   }
 }

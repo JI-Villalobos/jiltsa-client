@@ -7,6 +7,13 @@ usa [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+### Added
+- Registro de ventas de la sucursal (`/sales`): asistente que lee el Reporte General de
+  Ventas y el Reporte de Inventario/Utilidad de SICAR, etiqueta cada clave con la categoría
+  del catálogo (registrando los productos nuevos), permite reasignar al turno correcto las
+  líneas con usuario Admin y guarda las ventas. La sucursal es la de la sesión.
+- Servicios `sales`, `products` y `categories`, y parsers de los reportes de SICAR.
+
 ## [1.6.0] - 2026-11-12
 
 ### Added
