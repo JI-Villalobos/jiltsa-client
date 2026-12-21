@@ -7,6 +7,8 @@ usa [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-21
+
 ### Added
 - Registro de ventas de la sucursal (`/sales`): asistente que lee el Reporte General de
   Ventas y el Reporte de Inventario/Utilidad de SICAR, etiqueta cada clave con la categoría
@@ -61,7 +63,8 @@ usa [Semantic Versioning](https://semver.org/lang/es/).
 - Servicios de API alineados con la última versión de `api-docs.json`.
 - Tipos de los servicios corregidos para coincidir con los esquemas de la API.
 
-[Unreleased]: https://github.com/JI-Villalobos/jiltsa-client/compare/v1.6.0...HEAD
+[Unreleased]: https://github.com/JI-Villalobos/jiltsa-client/compare/v1.7.0...HEAD
+[1.7.0]: https://github.com/JI-Villalobos/jiltsa-client/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/JI-Villalobos/jiltsa-client/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/JI-Villalobos/jiltsa-client/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/JI-Villalobos/jiltsa-client/compare/v1.3.0...v1.4.0
